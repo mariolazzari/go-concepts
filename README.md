@@ -1,1 +1,3 @@
-# go-concepts
+# Go concepts
+
+## Interfaces

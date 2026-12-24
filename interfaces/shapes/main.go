@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/mariolazzari/go-demo/shape"
+	"github.com/mariolazzari/go-concepts/interfaces/shapes/shape"
 )
 
 func main() {
